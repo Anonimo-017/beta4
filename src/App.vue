@@ -1,15 +1,28 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <div class="encabezado">
+  <CompEncabezado />
+  </div>
+  <br>
+      <router-view />  
+    
+
+  <br>
+    <PieDePag />
+
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+//import Home from './components/Home.vue';
+import CompEncabezado from './components/General/CompEncabezado.vue';
+import PieDePag from './components/General/PieDePag.vue';
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    CompEncabezado,
+    //Home,
+    PieDePag,
+
   }
 }
 </script>
@@ -23,4 +36,5 @@ export default {
   color: #2c3e50;
   margin-top: 60px;
 }
+
 </style>
